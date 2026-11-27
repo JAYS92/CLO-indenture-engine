@@ -1,0 +1,5 @@
+class_name,balance_usd,spread_bps,seniority,oc_trigger,ic_trigger
+A,27000000,150,1,1.3,1.2
+B,4500000,220,2,1.3,1.2
+C,3150000,320,3,1.2,1.1
+Sub,9150000,,4,,

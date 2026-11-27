@@ -1,0 +1,15 @@
+case_id,area,situation,expected_behaviour
+E01,oc_ratio,OC exactly equal to trigger,Passes (>=)
+E02,oc_ratio,No CCC loans in pool,Excess is 0; adjusted par = performing par + defaulted recovery
+E03,oc_ratio,CCC par exactly at limit,"Excess is 0, no haircut"
+E04,oc_ratio,"All loans defaulted, performing par = 0","No division by zero; pct metrics return 0 or raise a clear error, decide and test"
+E05,ic_ratio,Interest available = 0,"Ratio 0, test fails, no exception"
+E06,concentration,"Two loans, same industry",Industry par is summed before comparing to the limit
+E07,concentration,Industry name differs only by case or whitespace,Treated as the same industry after normalising
+E08,warf,Rating not in rating_factors.csv,Raises an error naming the loan and rating
+E09,waterfall,Cash less than senior fees,"Trustee fee paid first, mgmt fee gets remainder, all notes shortfall"
+E10,waterfall,Cure amount larger than cash,"All cash diverted, tests still fail next period"
+E11,waterfall,Principal proceeds exceed Class A balance,"Class A to zero, remainder goes to B then C"
+E12,waterfall,Every period,Inflow minus outflow equals 0 within 0.01
+E13,pool,Same seed or same file loaded twice,Identical DataFrame
+E14,extraction,Extracted tranche balances do not sum to total notes,"Validation error raised, field flagged"

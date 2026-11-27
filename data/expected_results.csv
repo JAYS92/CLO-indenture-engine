@@ -1,0 +1,275 @@
+scenario_id,metric,expected_value,tolerance,note
+baseline,total_par,43800000,0.01,
+baseline,performing_par,42500000,0.01,
+baseline,defaulted_par,1300000,0.01,
+baseline,ccc_par,3800000,0.01,
+baseline,ccc_excess_par,612500.0,0.01,
+baseline,ccc_wavg_price,79.789474,0.001,
+baseline,adjusted_par_ex_cash,42896210.526316,0.01,
+baseline,warf,2872.235294,0.001,
+baseline,was_bps,387.941176,0.001,
+baseline,wal_years,4.983529,0.001,
+baseline,top_obligor_pct,0.042353,0.0001,
+baseline,top_industry_pct,0.164706,0.0001,
+baseline,top_industry,Software,,
+baseline,num_obligors,29,0,
+baseline,num_industries,10,0,
+baseline,pool_interest_proceeds,837187.5,0.01,
+baseline,trustee_fee_due,5475.0,0.01,
+baseline,mgmt_fee_due,16425.0,0.01,
+baseline,int_due_A,371250.0,0.01,
+baseline,int_due_B,69750.0,0.01,
+baseline,int_due_C,56700.0,0.01,
+baseline,adjusted_par,42896210.526316,0.01,
+baseline,oc_ab,1.361784,0.0001,
+baseline,oc_c,1.237986,0.0001,
+baseline,ic_ab,1.808571,0.0001,
+baseline,ic_c,1.611215,0.0001,
+baseline,ab_test_fail,0,0,
+baseline,c_test_fail,0,0,
+baseline,pay_trustee_fee,5475.0,0.01,
+baseline,pay_mgmt_fee,16425.0,0.01,
+baseline,pay_int_A,371250.0,0.01,
+baseline,pay_int_B,69750.0,0.01,
+baseline,pay_div_A_from_ab_test,0,0.01,
+baseline,pay_int_C,56700.0,0.01,
+baseline,pay_div_from_c_test,0,0.01,
+baseline,pay_principal_A,0,0.01,
+baseline,pay_principal_B,0,0.01,
+baseline,pay_principal_C,0,0.01,
+baseline,pay_sub_distribution,317587.5,0.01,
+baseline,end_A,27000000,0.01,
+baseline,end_B,4500000,0.01,
+baseline,end_C,3150000,0.01,
+baseline,oc_ab_pass,1,0,"1 = pass, 0 = fail"
+baseline,oc_c_pass,1,0,"1 = pass, 0 = fail"
+baseline,ic_ab_pass,1,0,"1 = pass, 0 = fail"
+baseline,ic_c_pass,1,0,"1 = pass, 0 = fail"
+baseline,obligor_limit_pass,1,0,"1 = pass, 0 = fail"
+baseline,industry_limit_pass,0,0,"1 = pass, 0 = fail"
+baseline,warf_pass,1,0,"1 = pass, 0 = fail"
+baseline,was_pass,1,0,"1 = pass, 0 = fail"
+baseline,wal_pass,1,0,"1 = pass, 0 = fail"
+baseline,min_obligors_pass,1,0,"1 = pass, 0 = fail"
+baseline,min_industries_pass,1,0,"1 = pass, 0 = fail"
+baseline,cash_conservation_diff,0.0,0.01,inflow minus all payments must be 0
+oc_stress,total_par,43800000,0.01,
+oc_stress,performing_par,39600000,0.01,
+oc_stress,defaulted_par,4200000,0.01,
+oc_stress,ccc_par,3800000,0.01,
+oc_stress,ccc_excess_par,830000.0,0.01,
+oc_stress,ccc_wavg_price,79.789474,0.001,
+oc_stress,adjusted_par_ex_cash,41112252.631579,0.01,
+oc_stress,warf,2883.383838,0.001,
+oc_stress,was_bps,388.068182,0.001,
+oc_stress,wal_years,4.982323,0.001,
+oc_stress,top_obligor_pct,0.045455,0.0001,
+oc_stress,top_industry_pct,0.176768,0.0001,
+oc_stress,top_industry,Software,,
+oc_stress,num_obligors,27,0,
+oc_stress,num_industries,10,0,
+oc_stress,pool_interest_proceeds,780187.5,0.01,
+oc_stress,trustee_fee_due,5475.0,0.01,
+oc_stress,mgmt_fee_due,16425.0,0.01,
+oc_stress,int_due_A,371250.0,0.01,
+oc_stress,int_due_B,69750.0,0.01,
+oc_stress,int_due_C,56700.0,0.01,
+oc_stress,adjusted_par,41112252.631579,0.01,
+oc_stress,oc_ab,1.305151,0.0001,
+oc_stress,oc_c,1.186501,0.0001,
+oc_stress,ic_ab,1.685434,0.0001,
+oc_stress,ic_c,1.501516,0.0001,
+oc_stress,ab_test_fail,0,0,
+oc_stress,c_test_fail,1,0,
+oc_stress,pay_trustee_fee,5475.0,0.01,
+oc_stress,pay_mgmt_fee,16425.0,0.01,
+oc_stress,pay_int_A,371250.0,0.01,
+oc_stress,pay_int_B,69750.0,0.01,
+oc_stress,pay_div_A_from_ab_test,0,0.01,
+oc_stress,pay_int_C,56700.0,0.01,
+oc_stress,pay_div_from_c_test,260587.5,0.01,
+oc_stress,pay_principal_A,0,0.01,
+oc_stress,pay_principal_B,0,0.01,
+oc_stress,pay_principal_C,0,0.01,
+oc_stress,pay_sub_distribution,0.0,0.01,
+oc_stress,end_A,26739412.5,0.01,
+oc_stress,end_B,4500000.0,0.01,
+oc_stress,end_C,3150000,0.01,
+oc_stress,oc_ab_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,oc_c_pass,0,0,"1 = pass, 0 = fail"
+oc_stress,ic_ab_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,ic_c_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,obligor_limit_pass,0,0,"1 = pass, 0 = fail"
+oc_stress,industry_limit_pass,0,0,"1 = pass, 0 = fail"
+oc_stress,warf_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,was_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,wal_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,min_obligors_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,min_industries_pass,1,0,"1 = pass, 0 = fail"
+oc_stress,cash_conservation_diff,0.0,0.01,inflow minus all payments must be 0
+severe,total_par,43800000,0.01,
+severe,performing_par,27200000,0.01,
+severe,defaulted_par,16600000,0.01,
+severe,ccc_par,3800000,0.01,
+severe,ccc_excess_par,1760000.0,0.01,
+severe,ccc_wavg_price,79.789474,0.001,
+severe,adjusted_par_ex_cash,33484294.736842,0.01,
+severe,warf,2947.647059,0.001,
+severe,was_bps,393.106618,0.001,
+severe,wal_years,4.954044,0.001,
+severe,top_obligor_pct,0.066176,0.0001,
+severe,top_industry_pct,0.154412,0.0001,
+severe,top_industry,Healthcare,,
+severe,num_obligors,19,0,
+severe,num_industries,10,0,
+severe,pool_interest_proceeds,539312.5,0.01,
+severe,trustee_fee_due,5475.0,0.01,
+severe,mgmt_fee_due,16425.0,0.01,
+severe,int_due_A,371250.0,0.01,
+severe,int_due_B,69750.0,0.01,
+severe,int_due_C,56700.0,0.01,
+severe,adjusted_par,33484294.736842,0.01,
+severe,oc_ab,1.062993,0.0001,
+severe,oc_c,0.966358,0.0001,
+severe,ic_ab,1.165073,0.0001,
+severe,ic_c,1.037938,0.0001,
+severe,ab_test_fail,1,0,
+severe,c_test_fail,1,0,
+severe,pay_trustee_fee,5475.0,0.01,
+severe,pay_mgmt_fee,16425.0,0.01,
+severe,pay_int_A,371250.0,0.01,
+severe,pay_int_B,69750.0,0.01,
+severe,pay_div_A_from_ab_test,76412.5,0.01,
+severe,pay_int_C,0.0,0.01,
+severe,pay_div_from_c_test,0,0.01,
+severe,pay_principal_A,0,0.01,
+severe,pay_principal_B,0,0.01,
+severe,pay_principal_C,0,0.01,
+severe,pay_sub_distribution,0.0,0.01,
+severe,shortfall_int_C,56700.0,0.01,
+severe,end_A,26923587.5,0.01,
+severe,end_B,4500000,0.01,
+severe,end_C,3150000,0.01,
+severe,oc_ab_pass,0,0,"1 = pass, 0 = fail"
+severe,oc_c_pass,0,0,"1 = pass, 0 = fail"
+severe,ic_ab_pass,0,0,"1 = pass, 0 = fail"
+severe,ic_c_pass,0,0,"1 = pass, 0 = fail"
+severe,obligor_limit_pass,0,0,"1 = pass, 0 = fail"
+severe,industry_limit_pass,0,0,"1 = pass, 0 = fail"
+severe,warf_pass,1,0,"1 = pass, 0 = fail"
+severe,was_pass,1,0,"1 = pass, 0 = fail"
+severe,wal_pass,1,0,"1 = pass, 0 = fail"
+severe,min_obligors_pass,0,0,"1 = pass, 0 = fail"
+severe,min_industries_pass,1,0,"1 = pass, 0 = fail"
+severe,cash_conservation_diff,0.0,0.01,inflow minus all payments must be 0
+cash_shortfall,total_par,43800000,0.01,
+cash_shortfall,performing_par,42500000,0.01,
+cash_shortfall,defaulted_par,1300000,0.01,
+cash_shortfall,ccc_par,3800000,0.01,
+cash_shortfall,ccc_excess_par,612500.0,0.01,
+cash_shortfall,ccc_wavg_price,79.789474,0.001,
+cash_shortfall,adjusted_par_ex_cash,42896210.526316,0.01,
+cash_shortfall,warf,2872.235294,0.001,
+cash_shortfall,was_bps,387.941176,0.001,
+cash_shortfall,wal_years,4.983529,0.001,
+cash_shortfall,top_obligor_pct,0.042353,0.0001,
+cash_shortfall,top_industry_pct,0.164706,0.0001,
+cash_shortfall,top_industry,Software,,
+cash_shortfall,num_obligors,29,0,
+cash_shortfall,num_industries,10,0,
+cash_shortfall,pool_interest_proceeds,837187.5,0.01,
+cash_shortfall,trustee_fee_due,5475.0,0.01,
+cash_shortfall,mgmt_fee_due,16425.0,0.01,
+cash_shortfall,int_due_A,371250.0,0.01,
+cash_shortfall,int_due_B,69750.0,0.01,
+cash_shortfall,int_due_C,56700.0,0.01,
+cash_shortfall,adjusted_par,42896210.526316,0.01,
+cash_shortfall,oc_ab,1.361784,0.0001,
+cash_shortfall,oc_c,1.237986,0.0001,
+cash_shortfall,ic_ab,0.648088,0.0001,
+cash_shortfall,ic_c,0.577367,0.0001,
+cash_shortfall,ab_test_fail,1,0,
+cash_shortfall,c_test_fail,1,0,
+cash_shortfall,pay_trustee_fee,5475.0,0.01,
+cash_shortfall,pay_mgmt_fee,16425.0,0.01,
+cash_shortfall,pay_int_A,278100.0,0.01,
+cash_shortfall,pay_int_B,0.0,0.01,
+cash_shortfall,pay_div_A_from_ab_test,0.0,0.01,
+cash_shortfall,pay_int_C,0.0,0.01,
+cash_shortfall,pay_div_from_c_test,0,0.01,
+cash_shortfall,pay_principal_A,0,0.01,
+cash_shortfall,pay_principal_B,0,0.01,
+cash_shortfall,pay_principal_C,0,0.01,
+cash_shortfall,pay_sub_distribution,0.0,0.01,
+cash_shortfall,shortfall_int_A,93150.0,0.01,
+cash_shortfall,shortfall_int_B,69750.0,0.01,
+cash_shortfall,shortfall_int_C,56700.0,0.01,
+cash_shortfall,end_A,27000000.0,0.01,
+cash_shortfall,end_B,4500000,0.01,
+cash_shortfall,end_C,3150000,0.01,
+cash_shortfall,oc_ab_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,oc_c_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,ic_ab_pass,0,0,"1 = pass, 0 = fail"
+cash_shortfall,ic_c_pass,0,0,"1 = pass, 0 = fail"
+cash_shortfall,obligor_limit_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,industry_limit_pass,0,0,"1 = pass, 0 = fail"
+cash_shortfall,warf_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,was_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,wal_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,min_obligors_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,min_industries_pass,1,0,"1 = pass, 0 = fail"
+cash_shortfall,cash_conservation_diff,0.0,0.01,inflow minus all payments must be 0
+principal_paydown,total_par,43800000,0.01,
+principal_paydown,performing_par,42500000,0.01,
+principal_paydown,defaulted_par,1300000,0.01,
+principal_paydown,ccc_par,3800000,0.01,
+principal_paydown,ccc_excess_par,612500.0,0.01,
+principal_paydown,ccc_wavg_price,79.789474,0.001,
+principal_paydown,adjusted_par_ex_cash,42896210.526316,0.01,
+principal_paydown,warf,2872.235294,0.001,
+principal_paydown,was_bps,387.941176,0.001,
+principal_paydown,wal_years,4.983529,0.001,
+principal_paydown,top_obligor_pct,0.042353,0.0001,
+principal_paydown,top_industry_pct,0.164706,0.0001,
+principal_paydown,top_industry,Software,,
+principal_paydown,num_obligors,29,0,
+principal_paydown,num_industries,10,0,
+principal_paydown,pool_interest_proceeds,837187.5,0.01,
+principal_paydown,trustee_fee_due,5475.0,0.01,
+principal_paydown,mgmt_fee_due,16425.0,0.01,
+principal_paydown,int_due_A,371250.0,0.01,
+principal_paydown,int_due_B,69750.0,0.01,
+principal_paydown,int_due_C,56700.0,0.01,
+principal_paydown,adjusted_par,44896210.526316,0.01,
+principal_paydown,oc_ab,1.425277,0.0001,
+principal_paydown,oc_c,1.295706,0.0001,
+principal_paydown,ic_ab,1.808571,0.0001,
+principal_paydown,ic_c,1.611215,0.0001,
+principal_paydown,ab_test_fail,0,0,
+principal_paydown,c_test_fail,0,0,
+principal_paydown,pay_trustee_fee,5475.0,0.01,
+principal_paydown,pay_mgmt_fee,16425.0,0.01,
+principal_paydown,pay_int_A,371250.0,0.01,
+principal_paydown,pay_int_B,69750.0,0.01,
+principal_paydown,pay_div_A_from_ab_test,0,0.01,
+principal_paydown,pay_int_C,56700.0,0.01,
+principal_paydown,pay_div_from_c_test,0,0.01,
+principal_paydown,pay_principal_A,2000000,0.01,
+principal_paydown,pay_principal_B,0,0.01,
+principal_paydown,pay_principal_C,0,0.01,
+principal_paydown,pay_sub_distribution,317587.5,0.01,
+principal_paydown,end_A,25000000,0.01,
+principal_paydown,end_B,4500000,0.01,
+principal_paydown,end_C,3150000,0.01,
+principal_paydown,oc_ab_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,oc_c_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,ic_ab_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,ic_c_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,obligor_limit_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,industry_limit_pass,0,0,"1 = pass, 0 = fail"
+principal_paydown,warf_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,was_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,wal_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,min_obligors_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,min_industries_pass,1,0,"1 = pass, 0 = fail"
+principal_paydown,cash_conservation_diff,0.0,0.01,inflow minus all payments must be 0

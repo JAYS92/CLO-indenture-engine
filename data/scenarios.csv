@@ -1,0 +1,6 @@
+scenario_id,defaulted_loan_ids,interest_override_usd,principal_proceeds_usd,description
+baseline,,,0,"Clean pool, one pre-defaulted loan (L17). Expect OC/IC pass, industry limit breach (Software)."
+oc_stress,L06;L11,,0,"Two extra defaults (L06, L11). Class C OC fails; Class A/B OC passes. Tests partial diversion."
+severe,L01;L03;L06;L10;L11;L13;L16;L19;L22;L25,,0,Ten extra defaults. Both OC tests and A/B IC fail. Tests diversion of all residual interest to Class A.
+cash_shortfall,,300000,0,"Baseline pool but only 300,000 interest cash. Tests shortfalls and fee priority."
+principal_paydown,,,2000000,"Baseline plus 2,000,000 principal proceeds. Tests principal waterfall to Class A."

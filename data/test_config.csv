@@ -1,0 +1,22 @@
+parameter,value,unit,definition
+sofr,0.04,fraction,Flat reference rate for all periods (simplification)
+period_fraction,0.25,years,"Quarterly payments; ACT/360 ignored, fixed 0.25"
+trustee_fee_rate,0.0005,fraction p.a.,"On total collateral par (performing + defaulted), paid first"
+senior_mgmt_fee_rate,0.0015,fraction p.a.,"On total collateral par, paid second"
+ccc_bucket_limit,0.075,fraction of performing par,"CCC par above this is excess, carried at par-weighted average CCC price in OC numerator (simplification; real indentures often use lowest price)"
+defaulted_carry,recovery_rate x par,,"Defaulted loans in OC numerator; excluded from WARF, WAS, WAL, concentrations, CCC bucket and interest"
+max_single_obligor,0.045,fraction of performing par,"Concentration limit, pass if <="
+max_industry,0.15,fraction of performing par,"Concentration limit, pass if <="
+max_warf,3000,rating factor,"Par-weighted over performing loans, pass if <="
+min_was,350,bps,"Par-weighted spread over performing loans, pass if >="
+min_obligors,25,count,"Performing obligors, pass if >="
+min_industries,8,count,"Industries with performing loans, pass if >=. Stand-in for a real diversity score"
+max_wal,5.5,years,"Par-weighted maturity of performing loans, pass if <="
+oc_ab_trigger,1.3,ratio,Adjusted par + principal cash divided by (A + B balance); pass if >=
+oc_c_trigger,1.2,ratio,Adjusted par + principal cash divided by (A + B + C balance); pass if >=
+ic_ab_trigger,1.2,ratio,Interest available divided by (fees + A int + B int); pass if >=
+ic_c_trigger,1.1,ratio,Interest available divided by (fees + A + B + C int); pass if >=
+pool_interest,sum par x (sofr + spread) x 0.25,,Performing loans only
+waterfall_order,"1 trustee fee, 2 mgmt fee, 3 Class A interest, 4 Class B interest, 5 A/B test cure (pay Class A principal), 6 Class C interest, 7 C test cure (pay A then B), 8 principal proceeds to A then B then C, 9 residual to Sub",,"Exact order used in expected_results.csv. Rebuild it from your indenture reading, then compare. Shortfalls are not deferred in this MVP"
+ab_cure_rule,"if A/B OC fails: pay A = min(cash, (A+B) - adj_par/trigger); if A/B IC fails: divert all remaining cash to A",,
+c_cure_rule,"if C OC fails: pay down = min(cash, (A+B+C) - adj_par/trigger), applied to A then B; if C IC fails: divert all remaining cash to A then B",,

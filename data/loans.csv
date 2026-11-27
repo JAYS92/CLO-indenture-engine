@@ -1,0 +1,31 @@
+loan_id,obligor,industry,moodys_rating,par_usd,spread_bps,maturity_years,price,defaulted,recovery_rate
+L01,Obligor 01,Software,B2,1500000,375,5.5,98.5,0,0.4
+L02,Obligor 02,Software,B3,1200000,450,6.0,96.0,0,0.4
+L03,Obligor 03,Software,B2,1800000,375,5.0,99.0,0,0.4
+L04,Obligor 04,Software,B1,1400000,325,4.5,99.5,0,0.4
+L05,Obligor 05,Software,Caa1,1100000,575,6.5,82.0,0,0.4
+L06,Obligor 06,Healthcare,B2,1600000,375,5.0,98.0,0,0.4
+L07,Obligor 07,Healthcare,B1,1500000,325,4.0,99.0,0,0.4
+L08,Obligor 08,Healthcare,Ba3,1700000,275,4.5,100.0,0,0.4
+L09,Obligor 09,Healthcare,B3,1000000,450,6.0,95.5,0,0.4
+L10,Obligor 10,Business Services,B2,1500000,375,5.5,98.5,0,0.4
+L11,Obligor 11,Business Services,B2,1300000,400,5.0,97.5,0,0.4
+L12,Obligor 12,Business Services,B1,1600000,325,3.5,99.0,0,0.4
+L13,Obligor 13,Chemicals,B2,1500000,375,5.0,98.0,0,0.4
+L14,Obligor 14,Chemicals,Caa1,1200000,600,6.0,80.0,0,0.4
+L15,Obligor 15,Chemicals,B1,1700000,325,4.0,99.5,0,0.4
+L16,Obligor 16,Retail,B3,1400000,450,5.5,96.0,0,0.4
+L17,Obligor 17,Retail,Ca,1300000,0,5.0,45.0,1,0.4
+L18,Obligor 18,Retail,B2,1500000,375,4.5,98.0,0,0.4
+L19,Obligor 19,Media,B2,1600000,375,5.0,98.0,0,0.4
+L20,Obligor 20,Media,Caa2,1500000,650,6.5,78.0,0,0.4
+L21,Obligor 21,Media,B1,1400000,325,4.0,99.0,0,0.4
+L22,Obligor 22,Consumer Products,B2,1500000,375,5.5,98.5,0,0.4
+L23,Obligor 23,Consumer Products,Ba3,1800000,275,4.0,100.0,0,0.4
+L24,Obligor 24,Consumer Products,B3,1300000,450,6.0,96.5,0,0.4
+L25,Obligor 25,Industrials,B1,1600000,325,3.5,99.5,0,0.4
+L26,Obligor 26,Industrials,B2,1500000,375,5.0,98.0,0,0.4
+L27,Obligor 27,Telecom,B2,1400000,400,5.5,97.5,0,0.4
+L28,Obligor 28,Telecom,B3,1300000,450,6.0,95.0,0,0.4
+L29,Obligor 29,Hospitality,B1,1500000,325,4.5,99.0,0,0.4
+L30,Obligor 30,Hospitality,B2,1600000,375,5.0,98.0,0,0.4
